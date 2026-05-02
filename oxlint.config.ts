@@ -1,0 +1,45 @@
+import { defineConfig } from 'oxlint'
+
+export default defineConfig({
+  plugins: ['typescript', 'unicorn', 'oxc'],
+  categories: {
+    correctness: 'error',
+  },
+  env: {
+    builtin: true,
+  },
+  options: {
+    typeAware: true,
+    typeCheck: true,
+  },
+  rules: {},
+  ignorePatterns: [
+    '**/node_modules',
+    '**/dist',
+    '**/pnpm-lock.yaml',
+    '**/output',
+    '**/coverage',
+    '**/temp',
+    '**/.temp',
+    '**/tmp',
+    '**/.tmp',
+    '**/.history',
+    '**/.vitepress/cache',
+    '**/.nuxt',
+    '**/.next',
+    '**/.svelte-kit',
+    '**/.vercel',
+    '**/.changeset',
+    '**/.idea',
+    '**/.vscode',
+    '**/.cache',
+    '**/.output',
+    '**/.vite-inspect',
+    '**/vite.config.*.timestamp-*',
+    '**/CHANGELOG*.md',
+    '**/*.min.*',
+    '**/LICENSE*',
+    '**/__snapshots__',
+    '**/.vite-hooks/**',
+  ],
+})
